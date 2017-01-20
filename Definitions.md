@@ -15,11 +15,11 @@ Problems in interpretation of data:
 
 ###Types of variables:
 
-* independent variables
+* Independent variables
 * Dependent variables  
 
-+ qualitative variable -- no ordering
-+ quantitative variables - ordering  
++ Qualitative variable -- no ordering
++ Quantitative variables - ordering  
 
 - Discrete variables.  -- integers etc.
 - Continuous variables.  -- time etc
