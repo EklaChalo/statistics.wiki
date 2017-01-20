@@ -15,8 +15,8 @@ Problems in interpretation of data:
 
 ###Types of variables:
 
-*independent variables
-*Dependent variables  
+* independent variables
+* Dependent variables  
 
 qualitative variable -- no ordering
 quantitative variables - ordering  
