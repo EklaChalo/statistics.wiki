@@ -18,8 +18,8 @@ Problems in interpretation of data:
 * independent variables
 * Dependent variables  
 
-+qualitative variable -- no ordering
-+quantitative variables - ordering  
++ qualitative variable -- no ordering
++ quantitative variables - ordering  
 
--Discrete variables.  -- integers etc.
--continuous variables.  -- time etc
+- Discrete variables.  -- integers etc.
+- Continuous variables.  -- time etc
