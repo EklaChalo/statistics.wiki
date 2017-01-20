@@ -6,3 +6,20 @@ Problems in interpretation of data:
 * 3rd variable problem
 * not enough information
 
+###Descriptive statistics
+>Descriptive statistics are numbers that are used to summarize and describe data.  // Summary  
+
+### Inferential statistics
+>The mathematical procedures whereby we convert information about the sample into intelligent guesses about the population is called inferential statistics. //derived guesses
+
+
+###Types of variables:
+
+independent variables
+Dependent variables  
+
+qualitative variable -- no ordering
+quantitative variables - ordering  
+
+Discrete variables.  -- integers etc.
+continuous variables.  -- time etc
