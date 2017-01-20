@@ -1,6 +1,6 @@
-### #Course content
+ #Course content
 
-## Introduction
+### Introduction
 ### Graphing Distributions
 ### Summarizing Distributions
 ### Describing Bivariate Data
